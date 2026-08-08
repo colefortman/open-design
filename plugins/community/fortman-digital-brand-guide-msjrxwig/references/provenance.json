@@ -1,0 +1,19 @@
+{
+  "candidateId": "b9cb4192-a70e-4659-9f44-45cc42a5e326",
+  "projectId": "brand-fortmanconsulting-ac632e",
+  "runId": "0885eb02-d576-4171-accf-b1a1dd895d37",
+  "conversationId": "94ebb461-0fff-4dec-9eec-ebfc373cae03",
+  "provenance": {
+    "summary": "Detected from BRAND.md after a successful run.",
+    "detectedAt": 1786155553799
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "BRAND.md",
+      "label": "BRAND.md",
+      "size": 2528,
+      "copied": true
+    }
+  ]
+}
